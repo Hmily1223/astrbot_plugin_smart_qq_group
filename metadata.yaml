@@ -1,0 +1,11 @@
+name: astrbot_plugin_smart_qq_group
+display_name: Smart QQ Group
+desc: 面向 QQ 群的智能管理插件，提供群聊记忆、规则审核和 AstrBot LLM 上下文增强。
+version: v0.1.0
+author: Hmily1223
+repo: https://github.com/Hmily1223/astrbot_plugin_smart_qq_group
+astrbot_version: ">=4.9.2,<5"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
